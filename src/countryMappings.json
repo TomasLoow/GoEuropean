@@ -1,4 +1,13 @@
 {
+  "buffer.com": {
+    "alternatives": [
+      {
+        "url": "www.sofia-post.com",
+        "name": "Sofia",
+        "origin": "France"
+      }
+    ]
+  },
   "chatgpt.com": {
     "alternatives": [
       {
