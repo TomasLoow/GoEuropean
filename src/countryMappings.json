@@ -207,6 +207,15 @@
       }
     ]
   },
+  "www.g2.com": {
+    "alternatives": [
+      {
+        "url": "altworthy.com",
+        "name": "Altworthy",
+        "origin": "Netherlands"
+      }
+    ]
+  },
   "grammarly.com": {
     "alternatives": [
       {
